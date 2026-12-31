@@ -1,5 +1,7 @@
 # 叙白集 · 原创离线工具作品展示
 
+[English](README.en.md) | 中文
+
 制作轻量离线工具与 AI 辅助原创音乐，分享好用、好听的数字作品。
 
 **爱发电主页：<https://afdian.com/a/xubaiji>**
